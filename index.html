@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101011">
+<meta name="description" content="Harsh Pal — Computer Science student and full-stack developer building GenAI products. Explore projects, skills, and experience.">
+<title>Harsh Pal — Build What Matters</title>
+<link rel="preload" href="assets/display.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/body.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="styles.css?v=9">
+<link rel="icon" href="assets/favicon.svg?v=9" type="image/svg+xml">
+<script defer src="script.js?v=9"></script>
+<script defer src="interactive.js?v=9"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+<header class="header">
+  <a class="brand" href="#home" aria-label="Harsh Pal home"><span class="brand-mark">HP</span><span class="brand-label">HARSH PAL<span>DEVELOPER PORTFOLIO</span></span></a>
+  <nav class="nav" aria-label="Main navigation"><a href="#home" class="active">Home</a><a href="#about">About</a><a href="#work">Work</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <div class="header-actions"><button id="agent-toggle" class="agent-toggle" type="button" aria-pressed="true" title="Toggle the cinematic build animation"><span class="agent-dot"></span><span class="agent-label">Build FX: on</span></button><button id="play-tour" class="tour-button" type="button" aria-pressed="false"><span class="play-mark">▷</span><span id="tour-label">Play build</span></button><button id="menu-toggle" class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">Menu</button></div>
+</header>
+<div id="agent-layer" aria-hidden="true">
+  <div class="builder-agent" data-agent="design" style="--agent:#a98cff"><div class="selection"><span class="selection-label"></span><i></i><i></i><i></i><i></i><b class="selection-size"></b></div><div class="agent-pointer"><i></i><span></span></div></div>
+  <div class="builder-agent" data-agent="content" style="--agent:#6ee5ff"><div class="selection"><span class="selection-label"></span><i></i><i></i><i></i><i></i><b class="selection-size"></b></div><div class="agent-pointer"><i></i><span></span></div></div>
+  <div class="builder-agent" data-agent="motion" style="--agent:#ffb454"><div class="selection"><span class="selection-label"></span><i></i><i></i><i></i><i></i><b class="selection-size"></b></div><div class="agent-pointer"><i></i><span></span></div></div>
+  <div class="builder-agent" data-agent="review" style="--agent:#97ed66"><div class="selection"><span class="selection-label"></span><i></i><i></i><i></i><i></i><b class="selection-size"></b></div><div class="agent-pointer"><i></i><span></span></div></div>
+</div>
+<div id="tour-bar" class="tour-bar" hidden><div class="tour-progress"><span id="tour-progress-fill"></span></div><div><span id="tour-status" role="status">Build tour</span><button type="button" id="stop-tour">Stop</button></div></div>
+<main id="main">
+<section id="home" class="hero section">
+  <div class="hero-grid" aria-hidden="true"></div><div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-inner shell">
+    <div class="hero-word" aria-hidden="true">DEVELOPER<span>.</span></div>
+    <div class="hero-copy build-piece">
+      <div class="eyebrow hero-role"><span class="tiny-square"></span> HELLO, I'M</div>
+      <h1>HARSH<br> PAL</h1>
+      <div class="hero-role-line">FULL STACK DEVELOPER</div><div class="hero-role-line secondary-role">GENAI PRODUCT BUILDER</div>
+      <p class="hero-description">I build full-stack applications and AI-driven experiences that make useful ideas real.</p>
+      <div class="button-row"><a class="button primary" href="#work">My work</a><a class="button secondary" href="assets/Harsh-Pal-Resume.pdf" download>Résumé</a></div>
+    </div>
+    <div class="portrait-wrap build-piece">
+      <div class="portrait-stage">
+        <img src="assets/harsh-cinematic.webp" srcset="assets/harsh-cinematic-small.webp 760w, assets/harsh-cinematic.webp 1200w" sizes="(max-width: 520px) 92vw, (max-width: 830px) 52vw, 46vw" alt="Harsh Pal in a navy suit" width="1200" height="933" fetchpriority="high" decoding="async">
+      </div>
+    </div>
+    <div class="hero-info build-piece">
+      <div class="focus-panel"><div class="focus-meta"><span><i class="signal"></i> CURRENTLY</span><span>JSSATE NOIDA</span></div><p>Building intelligent products at the intersection of <strong>web engineering</strong> and <strong>generative AI.</strong></p></div>
+      <div class="hero-stats"><div><strong>8</strong><span>CGPA</span></div><div><strong>2027</strong><span>Graduation</span></div><div><strong>5+</strong><span>AI projects</span></div></div>
+      <div class="hero-social" aria-label="Social profiles"><a href="https://github.com/harshpal130" target="_blank" rel="noopener"><svg class="social-icon icon-github" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.5-.28-5.12-1.25-5.12-5.56 0-1.23.44-2.24 1.16-3.03-.12-.28-.5-1.43.11-2.99 0 0 .95-.3 3.1 1.16a10.8 10.8 0 0 1 5.63 0c2.15-1.46 3.1-1.16 3.1-1.16.61 1.56.23 2.71.11 2.99.72.79 1.16 1.8 1.16 3.03 0 4.32-2.63 5.28-5.13 5.56.4.35.76 1.04.76 2.1v3.07c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg><span>GitHub</span></a><a href="https://www.linkedin.com/in/harshpal130/" target="_blank" rel="noopener"><svg class="social-icon icon-linkedin" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="3" fill="currentColor"/><path fill="#fff" d="M6 10h3v9H6zM7.5 5.3a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4ZM11 10h2.9v1.2h.1c.4-.8 1.4-1.6 2.8-1.6 3 0 3.5 2 3.5 4.5V19h-3v-4.3c0-1 0-2.3-1.5-2.3-1.5 0-1.7 1.1-1.7 2.2V19H11Z"/></svg><span>LinkedIn</span></a><a href="https://www.instagram.com/harsh_footballerr/" target="_blank" rel="noopener"><svg class="social-icon icon-instagram" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.7" r="1.2" fill="currentColor"/></svg><span>Instagram</span></a></div>
+    </div>
+    <div class="hero-footer"><span><i class="signal"></i> BASED IN INDIA</span><span>SCROLL TO EXPLORE <b>↓</b></span><span>CLASS OF 2027</span></div>
+  </div>
+</section>
+<div class="ticker" aria-label="Technologies: React, Node.js, Python, Java, LangChain, MongoDB, JavaScript">
+  <div class="ticker-track" aria-hidden="true">
+    <div class="ticker-set"><span>REACT</span><b>✦</b><span>NODE.JS</span><b>✦</b><span>PYTHON</span><b>✦</b><span>JAVA</span><b>✦</b><span>LANGCHAIN</span><b>✦</b><span>MONGODB</span><b>✦</b><span>JAVASCRIPT</span><b>✦</b></div>
+    <div class="ticker-set"><span>REACT</span><b>✦</b><span>NODE.JS</span><b>✦</b><span>PYTHON</span><b>✦</b><span>JAVA</span><b>✦</b><span>LANGCHAIN</span><b>✦</b><span>MONGODB</span><b>✦</b><span>JAVASCRIPT</span><b>✦</b></div>
+  </div>
+</div>
+<section id="about" class="section shell about">
+  <div class="section-tag"><span></span> ABOUT ME</div>
+  <div class="about-layout">
+    <div class="reveal"><h2>LEARN.<br>BUILD.<br><span class="red">REPEAT.</span></h2><p class="aside-note">Always learning how to turn complex ideas into useful software.</p></div>
+    <div class="about-content reveal">
+      <p class="lead">I'm a B.Tech Computer Science & Engineering student at <strong>JSS Academy of Technical Education, Noida</strong>, exploring the intersection of full-stack engineering and generative AI.</p>
+      <p>I enjoy building complete applications — from an intuitive frontend to reliable APIs, databases and AI workflows. My recent projects explore research automation, interview preparation and AI-assisted web experiences.</p>
+      <div class="about-facts"><div><strong>8</strong><span>CGPA · B.Tech CSE</span></div><div><strong>2027</strong><span>Expected graduation</span></div><div><strong>5+</strong><span>AI projects</span></div></div>
+      <div class="mini-principles"><article><span class="mini-icon">⟡</span><h3>Build for people</h3><p>Start with the problem, not just the technology.</p></article><article><span class="mini-icon">⌘</span><h3>Understand the stack</h3><p>Learn how each layer connects and works.</p></article><article><span class="mini-icon">◈</span><h3>Keep iterating</h3><p>Test, improve and turn ideas into working software.</p></article></div>
+    </div>
+  </div>
+</section>
+<section id="work" class="section work">
+  <div class="shell">
+    <div class="section-tag"><span></span> SELECTED PROJECTS</div>
+    <div class="section-intro reveal"><h2>SOLUTIONS, NOT<br><span class="red">JUST CODE.</span></h2><p>Three featured projects combining practical web engineering and generative AI. Explore the live applications or inspect their code.</p></div>
+    <div class="project-list">
+      <article class="project reveal">
+        <div class="project-identity"><span class="project-kind">FULL STACK / GENAI</span><h3>INTERVIEW<span class="red">IQ</span></h3></div>
+        <div class="project-content"><p>Role-based AI mock interviews, personalized performance evaluation, timed sessions, history and secure user authentication.</p><div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>OpenRouter</span></div><details class="project-details"><summary>How it works</summary><p>OpenRouter LLM APIs generate questions and evaluate responses. JWT and HTTP-only cookies protect REST APIs; Redux manages state, MongoDB persists session data and Razorpay handles payments.</p></details></div>
+        <div class="project-links"><a class="button primary" href="https://ai-interview-agent-9ahx.vercel.app/" target="_blank" rel="noopener">Live demo</a><a class="button secondary" href="https://github.com/harshpal130/AI-interview-AGENT" target="_blank" rel="noopener">Source code</a></div>
+      </article>
+      <article class="project reveal">
+        <div class="project-identity"><span class="project-kind">GENAI / RESEARCH</span><h3>RESEARCH<br>AGENT</h3></div>
+        <div class="project-content"><p>An AI-powered assistant that gathers, analyzes and summarizes information into structured research insights.</p><div class="tags"><span>Python</span><span>LangChain</span><span>Streamlit</span><span>LLMs</span></div><details class="project-details"><summary>How it works</summary><p>Multi-step research workflows connect user queries with LLM analysis and generate concise, structured research reports within a Streamlit interface.</p></details></div>
+        <div class="project-links"><a class="button primary" href="https://research-agent0.streamlit.app/" target="_blank" rel="noopener">Live demo</a><a class="button secondary" href="https://github.com/harshpal130/Research-Agent" target="_blank" rel="noopener">Source code</a></div>
+      </article>
+      <article class="project reveal">
+        <div class="project-identity"><span class="project-kind">WEB DEVELOPMENT / AI</span><h3>AI WEBSITE<br>BUILDER</h3></div>
+        <div class="project-content"><p>A responsive, AI-powered web application for intelligent and interactive web experiences.</p><div class="tags"><span>React</span><span>JavaScript</span><span>GenAI</span><span>Express</span><span>Node.js</span></div><details class="project-details"><summary>How it works</summary><p>React components provide a responsive interface, while AI-driven functionality and backend services support interactive web experiences.</p></details></div>
+        <div class="project-links"><a class="button primary" href="https://ai-webs-one.vercel.app/" target="_blank" rel="noopener">Live demo</a><a class="button secondary" href="https://github.com/harshpal130/AI-Webs" target="_blank" rel="noopener">Source code</a></div>
+      </article>
+    </div>
+    <div class="github-block reveal">
+      <div><div class="section-tag"><span></span> OPEN SOURCE & ACTIVITY</div><h3>More on GitHub.</h3><p>Explore my evolving repositories, side projects and contribution history.</p><a class="button secondary" href="https://github.com/harshpal130" target="_blank" rel="noopener">Visit GitHub profile</a></div>
+      <div class="github-panel"><div class="github-status"><span id="github-status"><span class="signal"></span> Checking public GitHub data</span><a href="https://github.com/harshpal130?tab=repositories" target="_blank" rel="noopener">Repositories</a></div><div class="git-metrics"><div><strong id="repo-count">—</strong><span>Public repositories</span></div><div><strong id="follower-count">—</strong><span>Followers</span></div></div><img id="city-image" src="https://raw.githubusercontent.com/harshpal130/harshpal130/main/profile/city-3d.svg" alt="Harsh's GitHub contribution city visualization" loading="lazy"><p id="city-fallback" hidden>View my contribution city on the GitHub profile.</p></div>
+    </div>
+  </div>
+</section>
+<section id="journey" class="section shell journey">
+  <div class="section-tag"><span></span> EDUCATION & EXPERIENCE</div>
+  <div class="section-intro reveal"><h2>EVERY STEP<br><span class="red">COUNTS.</span></h2><p>My development journey through computer science, real projects, hackathons and hands-on industry exposure.</p></div>
+  <div class="timeline reveal">
+    <article><div class="time">2027</div><div><span class="project-kind">EXPECTED GRADUATION</span><h3>B.Tech · Computer Science & Engineering</h3><p>JSS Academy of Technical Education, Noida · CGPA 8.</p></div></article>
+    <article><div class="time">2026</div><div><span class="project-kind">SEP — OCT · INTERNSHIP</span><h3>Full Stack Developer Intern</h3><p>Codec Technologies Pvt. Ltd. · Completed a one-month internship program with practical web development, frontend/backend integration and software engineering experience.</p></div></article>
+    <article><div class="time">2026</div><div><span class="project-kind">ACHIEVEMENT</span><h3>Adobe University Hackathon</h3><p>Selected as a semifinalist.</p></div></article>
+    <article><div class="time">2024</div><div><span class="project-kind">ACHIEVEMENT</span><h3>Smart India Hackathon</h3><p>College-level hackathon winner; advanced to SIH-level selection.</p></div></article>
+    <article><div class="time">2022</div><div><span class="project-kind">EDUCATION</span><h3>Senior Secondary (Class XII)</h3><p>CBSE · 92.6%.</p></div></article>
+  </div>
+  <div class="certs reveal"><h3>Learning beyond the classroom</h3><div class="cert-grid"><p><span>UDEMY</span>JavaScript Fundamentals to Advanced: Full Stack Development</p><p><span>UDEMY</span>Complete Artificial Intelligence and Python Developer Course</p><p><span>UDEMY</span>Complete Node.js Bootcamp: From Basics to Advanced</p><p><span>CITI · FORAGE</span>Technology Software Development Job Simulation</p></div></div>
+</section>
+<section id="skills" class="section skills">
+  <div class="shell">
+    <div class="section-tag"><span></span> TECHNICAL SKILLS</div>
+    <div class="section-intro reveal"><h2>THE<br><span class="red">TOOLKIT.</span></h2><p>Technologies I work with and foundational concepts I'm strengthening through practical projects.</p></div>
+    <div class="skill-network reveal" aria-labelledby="network-title">
+      <div class="network-header"><div><h3 id="network-title">Interactive skill network</h3><p>Hover or tap a technology to explore how I use it. Drag a node with your mouse.</p></div><button id="network-motion" type="button" class="network-motion" aria-pressed="false"><span aria-hidden="true">Ⅱ</span> <span id="network-motion-label">Pause motion</span></button></div>
+      <div class="network-layout">
+        <div class="network-stage" id="network-stage">
+          <canvas id="network-lines" aria-hidden="true"></canvas>
+          <div id="network-nodes" class="network-nodes" role="group" aria-label="Explore my technologies">
+            <button type="button" class="skill-node" data-skill="react" style="--node:#66d9ed;--nx:14%;--ny:16%" aria-pressed="true"><span class="node-ball">⚛</span><span class="node-name">React</span></button>
+            <button type="button" class="skill-node" data-skill="js" style="--node:#ffd365;--nx:38%;--ny:13%" aria-pressed="false"><span class="node-ball">JS</span><span class="node-name">JavaScript</span></button>
+            <button type="button" class="skill-node" data-skill="node" style="--node:#7ee787;--nx:62%;--ny:20%" aria-pressed="false"><span class="node-ball">N</span><span class="node-name">Node.js</span></button>
+            <button type="button" class="skill-node" data-skill="express" style="--node:#7ee787;--nx:85%;--ny:14%" aria-pressed="false"><span class="node-ball">EX</span><span class="node-name">Express.js</span></button>
+            <button type="button" class="skill-node" data-skill="htmlcss" style="--node:#ff805f;--nx:18%;--ny:42%" aria-pressed="false"><span class="node-ball">&lt;/&gt;</span><span class="node-name">HTML / CSS</span></button>
+            <button type="button" class="skill-node" data-skill="genai" style="--node:#d2a5ff;--nx:43%;--ny:40%" aria-pressed="false"><span class="node-ball">✳</span><span class="node-name">GenAI</span></button>
+            <button type="button" class="skill-node" data-skill="mongo" style="--node:#90e099;--nx:66%;--ny:45%" aria-pressed="false"><span class="node-ball">M</span><span class="node-name">MongoDB</span></button>
+            <button type="button" class="skill-node" data-skill="sql" style="--node:#77b6ff;--nx:87%;--ny:39%" aria-pressed="false"><span class="node-ball">SQL</span><span class="node-name">SQL</span></button>
+            <button type="button" class="skill-node" data-skill="python" style="--node:#80baff;--nx:12%;--ny:73%" aria-pressed="false"><span class="node-ball">PY</span><span class="node-name">Python</span></button>
+            <button type="button" class="skill-node" data-skill="java" style="--node:#ff9c63;--nx:32%;--ny:79%" aria-pressed="false"><span class="node-ball">J</span><span class="node-name">Java</span></button>
+            <button type="button" class="skill-node" data-skill="langchain" style="--node:#9bdfc4;--nx:52%;--ny:72%" aria-pressed="false"><span class="node-ball">LC</span><span class="node-name">LangChain</span></button>
+            <button type="button" class="skill-node" data-skill="git" style="--node:#f99079;--nx:73%;--ny:83%" aria-pressed="false"><span class="node-ball">GIT</span><span class="node-name">Git & GitHub</span></button>
+            <button type="button" class="skill-node" data-skill="c" style="--node:#9cb6ff;--nx:88%;--ny:66%" aria-pressed="false"><span class="node-ball">C</span><span class="node-name">C</span></button>
+          </div>
+        </div>
+        <aside class="network-details" id="network-details" aria-live="polite" aria-atomic="true">
+          <div class="network-detail-top"><span id="network-category" class="network-category">Frontend</span><span class="network-indicator" aria-hidden="true"></span></div>
+          <span class="network-detail-icon" id="network-icon" aria-hidden="true">⚛</span>
+          <h3 id="network-skill-name">React</h3>
+          <p id="network-description">Build responsive, reusable component-based interfaces for web applications.</p>
+          <div class="network-use"><h4>In my work</h4><p id="network-use">InterviewIQ and AI Website Builder use React for their frontend experiences.</p></div>
+          <a class="button secondary" id="network-project" href="https://github.com/harshpal130/AI-Webs" target="_blank" rel="noopener">Explore related project</a>
+          <div class="network-hint">Connected nodes represent related technologies.</div>
+        </aside>
+      </div>
+    </div>
+    <div class="skill-grid">
+      <article class="skill reveal"><span class="skill-symbol">&lt;/&gt;</span><h3>Frontend</h3><p>Interfaces that bring ideas to life.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>React.js</span></div></article>
+      <article class="skill reveal"><span class="skill-symbol">{ }</span><h3>Backend & APIs</h3><p>Application logic and API integration.</p><div class="tags"><span>Node.js</span><span>Express.js</span><span>REST APIs</span></div></article>
+      <article class="skill reveal"><span class="skill-symbol">✳</span><h3>Generative AI</h3><p>Intelligent, LLM-powered workflows.</p><div class="tags"><span>GenAI</span><span>LLMs</span><span>LangChain</span></div></article>
+      <article class="skill reveal"><span class="skill-symbol">▤</span><h3>Databases</h3><p>Data modeling and persistence.</p><div class="tags"><span>MongoDB</span><span>SQL</span></div></article>
+      <article class="skill reveal"><span class="skill-symbol">λ</span><h3>Programming</h3><p>Core programming and problem solving.</p><div class="tags"><span>Java</span><span>Python</span><span>C</span></div></article>
+      <article class="skill reveal"><span class="skill-symbol">⌘</span><h3>Computer Science</h3><p>Foundations that support better software.</p><div class="tags"><span>DSA</span><span>OOP</span><span>DBMS</span><span>OS</span><span>Networks</span></div></article>
+    </div>
+  </div>
+</section>
+<section id="contact" class="section contact">
+  <div class="contact-grid" aria-hidden="true"></div>
+  <div class="shell contact-inner reveal">
+    <div class="contact-intro">
+      <div class="section-tag"><span></span> LET'S CONNECT</div>
+      <h2>LET'S MAKE<br>SOMETHING<br><span class="red">MEANINGFUL.</span></h2>
+      <p>Have a project, an opportunity or an interesting idea? I'd love to connect.</p>
+      <div class="contact-method"><span>Email</span><a class="email-link" href="mailto:harsh130444@gmail.com">harsh130444@gmail.com</a><button class="button secondary" id="copy-email" type="button">Copy email</button><span class="copy-status" id="copy-status" role="status"></span></div>
+      <div class="socials"><a href="https://github.com/harshpal130" target="_blank" rel="noopener"><span class="social-label"><svg class="social-icon icon-github" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.62 1.22 3.26.93.1-.73.39-1.22.71-1.5-2.5-.28-5.12-1.25-5.12-5.56 0-1.23.44-2.24 1.16-3.03-.12-.28-.5-1.43.11-2.99 0 0 .95-.3 3.1 1.16a10.8 10.8 0 0 1 5.63 0c2.15-1.46 3.1-1.16 3.1-1.16.61 1.56.23 2.71.11 2.99.72.79 1.16 1.8 1.16 3.03 0 4.32-2.63 5.28-5.13 5.56.4.35.76 1.04.76 2.1v3.07c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></svg>GitHub</span><small>@harshpal130</small></a><a href="https://www.linkedin.com/in/harshpal130/" target="_blank" rel="noopener"><span class="social-label"><svg class="social-icon icon-linkedin" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="2" width="20" height="20" rx="3" fill="currentColor"/><path fill="#fff" d="M6 10h3v9H6zM7.5 5.3a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 0 0 0-3.4ZM11 10h2.9v1.2h.1c.4-.8 1.4-1.6 2.8-1.6 3 0 3.5 2 3.5 4.5V19h-3v-4.3c0-1 0-2.3-1.5-2.3-1.5 0-1.7 1.1-1.7 2.2V19H11Z"/></svg>LinkedIn</span><small>/in/harshpal130</small></a><a href="https://www.instagram.com/harsh_footballerr/" target="_blank" rel="noopener"><span class="social-label"><svg class="social-icon icon-instagram" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.7" r="1.2" fill="currentColor"/></svg>Instagram</span><small>@harsh_footballerr</small></a></div>
+    </div>
+    <div class="contact-form-panel">
+      <div class="contact-form-heading"><div class="section-tag"><span></span> CONTACT</div><h3>Send me a message.</h3><p>Write your message here, then open it in your email app to send it.</p></div>
+      <form id="portfolio-contact" action="mailto:harsh130444@gmail.com" method="post" enctype="text/plain">
+        <div class="contact-form-row">
+          <div class="contact-field"><label for="contact-name">Your name</label><input id="contact-name" name="name" type="text" autocomplete="name" required maxlength="100" placeholder="Full name"></div>
+          <div class="contact-field"><label for="contact-email">Email address</label><input id="contact-email" name="email" type="email" autocomplete="email" required maxlength="200" placeholder="you@example.com"></div>
+        </div>
+        <div class="contact-field"><label for="contact-subject">Subject</label><input id="contact-subject" name="subject" type="text" required maxlength="140" placeholder="What's this about?"></div>
+        <div class="contact-field"><label for="contact-message">Your message</label><textarea id="contact-message" name="message" required maxlength="2500" rows="6" placeholder="Tell me about your idea or opportunity…"></textarea></div>
+        <div class="contact-form-actions"><button class="button primary" type="submit">Open email draft</button><button class="button secondary" id="copy-contact" type="button">Copy message</button></div>
+        <p id="contact-form-status" class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer shell"><a class="brand-mark" href="#home">HP</a><p>© <span id="year">2026</span> Harsh Pal</p><a href="#home">Back to top</a></footer>
+<noscript><style>#agent-layer,.agent-toggle,.tour-button{display:none}.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</body></html>
